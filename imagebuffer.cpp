@@ -24,7 +24,7 @@ ImageBuffer::~ImageBuffer()
 void ImageBuffer::appendImageData(QByteArray &img)
 {
     {
-        std::unique_lock<std::mutex> lck(mtx_);
+        std::lock_guard<std::mutex> lck(mtx_);
         imgs.push_back(img);
     }
     emit imgDataArrived();
@@ -33,7 +33,7 @@ void ImageBuffer::appendImageData(QByteArray &img)
 void ImageBuffer::saveImageData()
 {
     {
-        std::unique_lock<std::mutex> lck(mtx_);
+        std::lock_guard<std::mutex> lck(mtx_);
         QByteArray pop_img;
         pop_img = imgs.front();
         imgs.pop_front();
