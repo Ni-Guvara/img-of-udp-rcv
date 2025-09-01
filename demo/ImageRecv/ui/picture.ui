@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Picture</class>
+ <widget class="QWidget" name="Picture">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1000</width>
+    <height>750</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget{
+background:rgb(255,255,255);
+}</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout">
+   <item row="0" column="0">
+    <layout class="QVBoxLayout" name="verticalLayout_2" stretch="10,0">
+     <item>
+      <layout class="QVBoxLayout" name="verticalLayout" stretch="1,7,1,1">
+       <item>
+        <layout class="QHBoxLayout" name="horizontalLayout_4" stretch="2,2,1,2,2">
+         <item>
+          <widget class="QPushButton" name="UpPB">
+           <property name="styleSheet">
+            <string notr="true">QPushButton{
+border-radius:10px;
+background:lightgray;
+}
+QPushButton::hover{
+background:#AAB1B6;
+}</string>
+           </property>
+           <property name="text">
+            <string>前主</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="DownPB">
+           <property name="styleSheet">
+            <string notr="true">QPushButton{
+border-radius:10px;
+background:lightgray;
+}
+QPushButton::hover{
+background:#AAB1B6;
+}</string>
+           </property>
+           <property name="text">
+            <string>后主</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="horizontalSpacer">
+           <property name="orientation">
+            <enum>Qt::Horizontal</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>40</width>
+             <height>20</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+         <item>
+          <widget class="QPushButton" name="listenPB">
+           <property name="styleSheet">
+            <string notr="true">QPushButton{
+border-radius:10px;
+background:lightgray;
+}
+QPushButton::hover{
+background:#AAB1B6;
+}</string>
+           </property>
+           <property name="text">
+            <string>监听</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <layout class="QHBoxLayout" name="horizontalLayout_2">
+           <item>
+            <layout class="QHBoxLayout" name="horizontalLayout_7">
+             <item>
+              <widget class="QLabel" name="label_5">
+               <property name="text">
+                <string>协议：</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QComboBox" name="protocolCB">
+               <property name="styleSheet">
+                <string notr="true">QComboBox {
+       font-size: 16px;
+       color: black;
+       background-color: lightgray;
+       padding: 5px;
+   }
+   QComboBox QAbstractItemView {
+       background-color: white;       
+       selection-background-color: blue; 
+       selection-color: yellow;          
+       font-size: 16px;               
+       min-height: 30px;              
+   }</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_4">
+               <property name="text">
+                <string>IP：</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="IpLE">
+               <property name="minimumSize">
+                <size>
+                 <width>200</width>
+                 <height>0</height>
+                </size>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QLabel" name="label_2">
+             <property name="text">
+              <string>端口：</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLineEdit" name="portLE"/>
+           </item>
+          </layout>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QLabel" name="label_3">
+         <property name="text">
+          <string/>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="horizontalLayout_5">
+         <item>
+          <widget class="QRadioButton" name="radioButton">
+           <property name="text">
+            <string>原图</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QRadioButton" name="radioButton_2">
+           <property name="text">
+            <string>彩色</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QRadioButton" name="radioButton_3">
+           <property name="text">
+            <string>红色</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QRadioButton" name="radioButton_4">
+           <property name="text">
+            <string>绿色</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QRadioButton" name="radioButton_5">
+           <property name="text">
+            <string>蓝色</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="horizontalLayout_3" stretch="2,1,1,1">
+         <item>
+          <layout class="QHBoxLayout" name="horizontalLayout">
+           <item>
+            <widget class="QLabel" name="label">
+             <property name="text">
+              <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:16pt;&quot;&gt;图像张数：&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QSpinBox" name="imageNum_spinBox">
+             <property name="styleSheet">
+              <string notr="true">QSpinBox::up-button {
+	subcontrol-origin:border;
+    subcontrol-position:right;
+ 	image: url(:/new/icon/icon/plus.png);
+    width: 30px;
+    height: 30px;       
+}
+QSpinBox::down-button {
+	subcontrol-origin:border;
+    subcontrol-position:left;
+ 	image: url(:/new/icon/icon/minus.png);
+    width: 30px;
+    height: 30px; 
+}
+
+QSpinBox{
+border-width:5px;
+border-radius:10px;
+font-size:25px;
+border-radius:10px;
+background:lightgray;
+}</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item>
+          <widget class="QPushButton" name="getImage_Button">
+           <property name="styleSheet">
+            <string notr="true">QPushButton{
+border-radius:10px;
+background:lightgray;
+}
+QPushButton::hover{
+background:#AAB1B6;
+}</string>
+           </property>
+           <property name="text">
+            <string>获取图像</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="saveImage_Button">
+           <property name="styleSheet">
+            <string notr="true">QPushButton{
+border-radius:10px;
+background:lightgray;
+}
+QPushButton::hover{
+background:#AAB1B6;
+}</string>
+           </property>
+           <property name="text">
+            <string>导出图像</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="saveImage_Button_2">
+           <property name="styleSheet">
+            <string notr="true">QPushButton{
+border-radius:10px;
+background:lightgray;
+}
+QPushButton::hover{
+background:#AAB1B6;
+}</string>
+           </property>
+           <property name="text">
+            <string>分析图像</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <widget class="QWidget" name="bottomWidget" native="true">
+       <property name="styleSheet">
+        <string notr="true">QWidget#bottomWidget{
+border-radius:10px;
+background:#5794b3;
+color:blue;
+}</string>
+       </property>
+       <layout class="QHBoxLayout" name="horizontalLayout_6">
+        <item>
+         <widget class="QPushButton" name="qsbFlow">
+          <property name="styleSheet">
+           <string notr="true">QSwitchButton{
+    background:#A7A7A7; /*Unchecked背景*/
+    border: none;
+    border-radius: 15px; /*圆角*/
+    height: 30px;
+    width: 80px;
+}
+QSwitchButton:checked{
+    background: #4CCCE6;
+}
+QSwitchButton::handle{
+    background: #DDDDDD;
+    border:0px solid;
+    min-width:30px;
+    max-width:30px;
+    border-radius:15px; /*圆角*/
+}
+QSwitchButton::handle:checked{
+    background: green;
+}
+</string>
+          </property>
+          <property name="text">
+           <string>PushButton</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbFlow">
+          <property name="styleSheet">
+           <string notr="true">background: transparent;
+color:white;</string>
+          </property>
+          <property name="text">
+           <string>流量</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="qsbValve">
+          <property name="styleSheet">
+           <string notr="true">QSwitchButton{
+    background:#A7A7A7; /*Unchecked背景*/
+    border: none;
+    border-radius: 15px; /*圆角*/
+    height: 30px;
+    width: 80px;
+}
+QSwitchButton:checked{
+    background: #4CCCE6;
+}
+QSwitchButton::handle{
+    background: #DDDDDD;
+    border:0px solid;
+    min-width:30px;
+    max-width:30px;
+    border-radius:15px; /*圆角*/
+}
+QSwitchButton::handle:checked{
+    background: green;
+}
+</string>
+          </property>
+          <property name="text">
+           <string>PushButton</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbValve">
+          <property name="styleSheet">
+           <string notr="true">background: transparent;
+color:white;</string>
+          </property>
+          <property name="text">
+           <string>汽阀</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="horizontalSpacer_2">
+          <property name="orientation">
+           <enum>Qt::Horizontal</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>40</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item>
+         <widget class="QPushButton" name="retSettingsPB">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+            <horstretch>0</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="font">
+           <font>
+            <weight>75</weight>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="text">
+           <string>返回</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
